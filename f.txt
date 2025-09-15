@@ -1,0 +1,20 @@
+ https://doi.org/10.5281/zenodo.15756738       This work is released under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+All designs and concepts within, including the Zeus Ring, SuperState Battery, and related systems, are permanently open-source. No patent or proprietary claim may be made on these systems. 
+Attribution: James Rhymer     
+
+
+
+ https://doi.org/10.5281/zenodo.15765658       This work is released under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+All designs and concepts within, including the CryoFlux Shell Integration for Ultra-High-Field MRI Systems  and related systems, are permanently open-source. No patent or proprietary claim may be made on these systems. 
+Attribution: James Rhymer  
+
+
+ https://doi.org/10.5281/zenodo.16366897      This work is released under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+All designs and concepts within, including the Magnetic Speaker Modern propulsion and shielding systems, are permanently open-source. No patent or proprietary claim may be made on these systems. 
+Attribution: James Rhymer  
+
+
+https://doi.org/10.5281/zenodo.16721891       This work is released under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+All designs and concepts within, including the Æoline Bell A Harmonic Quantum Resonator for Entangled Communication through the Æoline Band Frequency, are permanently open-source. 
+No patent or proprietary claim may be made on these systems. 
+Attribution: James Rhymer  
