@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Log files
+*.log
+
+# Test artifacts and screenshots
+*.png
